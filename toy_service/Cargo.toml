@@ -5,7 +5,7 @@ edition = "2024"
 description = "A simple service for Raspberry Pi that calls a vulnerable binary"
 
 [dependencies]
-rand = "0.9.2"
+rand = "0.9.3"
 
 [dev-dependencies]
 cargo-deb = "3.3.0"
